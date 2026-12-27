@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#1f6f4a">
+<meta name="description" content="Lihat menu, pilih pesanan, dan bayar dengan QRIS.">
+<title>Warung Contoh - Menu</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="top-in">
+    <div class="brand">
+      <h1 id="shopName">Warung Contoh</h1>
+      <p id="shopTag">Masakan rumahan, siap diantar ke meja.</p>
+    </div>
+    <span class="open" id="shopOpen">Buka</span>
+  </div>
+  <nav class="cats" id="cats" aria-label="Kategori menu"></nav>
+</header>
+
+<main id="menu" class="menu" aria-live="polite">
+  <p class="loading" id="loading">Memuat menu…</p>
+</main>
+
+<div class="bar" id="bar" hidden>
+  <button type="button" class="bar-btn" id="barBtn">
+    <span class="bar-count" id="barCount">0 item</span>
+    <span class="bar-total" id="barTotal">Rp 0</span>
+    <span class="bar-go">Lihat pesanan</span>
+  </button>
+</div>
+
+<dialog id="sheet" class="sheet" aria-labelledby="sheetTitle">
+  <div class="sheet-head">
+    <h2 id="sheetTitle">Pesanan kamu</h2>
+    <button type="button" class="x" id="sheetClose" aria-label="Tutup">×</button>
+  </div>
+  <div class="sheet-body" id="sheetBody"></div>
+</dialog>
+
+<div class="toast" id="toast" role="status"></div>
+<script src="app.js"></script>
+</body>
+</html>
